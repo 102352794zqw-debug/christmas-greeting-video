@@ -1,0 +1,163 @@
+{
+  "id": "santa-fashion",
+  "price_spark": null,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30
+  },
+  "video_layer": {
+    "segments": [
+      {
+        "file": "video/base.mp4",
+        "start": 0,
+        "dur": 15.066667
+      }
+    ],
+    "variants": [],
+    "safe_zones": [
+      {
+        "id": "title",
+        "rect": [
+          60,
+          104,
+          600,
+          105
+        ]
+      },
+      {
+        "id": "photo",
+        "rect": [
+          165,
+          225,
+          390,
+          395
+        ]
+      },
+      {
+        "id": "note",
+        "rect": [
+          92,
+          630,
+          536,
+          225
+        ]
+      }
+    ]
+  },
+  "animation_layer": {
+    "font": "animation/fonts/patrickhand.ttf",
+    "palettes": {
+      "classic": {
+        "ink": "#802937"
+      }
+    },
+    "elements": [
+      {
+        "component": "family-photo",
+        "field": "photo",
+        "rect": [
+          180,
+          225,
+          360,
+          375
+        ],
+        "appear": 11,
+        "fade_in": 0.45,
+        "rotation": -3
+      },
+      {
+        "component": "greeting",
+        "appear": 11,
+        "fade_in": 0.45,
+        "width": 540,
+        "lines": [
+          {
+            "key": "ship_to",
+            "prefix": "To ",
+            "center": [
+              360,
+              666
+            ],
+            "size": 38
+          },
+          {
+            "key": "line1",
+            "center": [
+              360,
+              725
+            ],
+            "size": 29
+          },
+          {
+            "key": "line2",
+            "center": [
+              360,
+              768
+            ],
+            "size": 29
+          },
+          {
+            "key": "sign",
+            "center": [
+              360,
+              832
+            ],
+            "size": 32
+          }
+        ]
+      }
+    ],
+    "fixed_title": {
+      "text": "Merry Christmas",
+      "file": "animation/title.png"
+    }
+  },
+  "audio_layer": {
+    "bgm": {
+      "default": "audio/background.m4a",
+      "in_at": 0,
+      "replaceable": false
+    },
+    "sfx": [],
+    "voice": {
+      "at": 7,
+      "max": 8,
+      "duck_bgm_db": -10,
+      "extend_tail": false
+    }
+  },
+  "order_form": [
+    {
+      "key": "photo",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "ship_to",
+      "max": 20,
+      "required": true
+    },
+    {
+      "key": "line1",
+      "max": 38,
+      "required": true
+    },
+    {
+      "key": "line2",
+      "max": 32,
+      "required": true
+    },
+    {
+      "key": "sign",
+      "max": 24,
+      "required": true
+    },
+    {
+      "key": "voice",
+      "type": "audio",
+      "max_sec": 8,
+      "required": false
+    }
+  ]
+}
