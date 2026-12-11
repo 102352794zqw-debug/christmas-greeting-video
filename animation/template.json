@@ -1,0 +1,150 @@
+{
+  "id": "christmas-sleigh",
+  "price_spark": null,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30
+  },
+  "video_layer": {
+    "segments": [
+      {
+        "file": "video/base.mp4",
+        "start": 0,
+        "dur": 15.066667
+      }
+    ],
+    "variants": [],
+    "safe_zones": [
+      {
+        "id": "tag",
+        "rect": [
+          400,
+          476,
+          222,
+          132
+        ]
+      },
+      {
+        "id": "greeting",
+        "rect": [
+          106,
+          838,
+          508,
+          256
+        ]
+      }
+    ]
+  },
+  "animation_layer": {
+    "font": "animation/fonts/patrickhand.ttf",
+    "palettes": {
+      "classic": {
+        "tag": "#682820",
+        "ink": "#FFE9BE"
+      },
+      "frost": {
+        "tag": "#253E55",
+        "ink": "#E5F3FF"
+      }
+    },
+    "elements": [
+      {
+        "component": "gift-tag",
+        "appear": 0,
+        "disappear": 1.1,
+        "fade_out": 0.25,
+        "center": [
+          512,
+          542
+        ],
+        "rotation": -16,
+        "field": "ship_to",
+        "prefix": "To ",
+        "width": 205,
+        "size": 35
+      },
+      {
+        "component": "greeting",
+        "appear": 5.6,
+        "fade_in": 0.45,
+        "width": 496,
+        "lines": [
+          {
+            "key": "line1",
+            "center": [
+              360,
+              879
+            ],
+            "size": 46
+          },
+          {
+            "key": "line2",
+            "center": [
+              360,
+              957
+            ],
+            "size": 34
+          },
+          {
+            "key": "sign",
+            "center": [
+              360,
+              1067
+            ],
+            "size": 33
+          }
+        ]
+      }
+    ]
+  },
+  "audio_layer": {
+    "bgm": {
+      "default": "audio/background.m4a",
+      "in_at": 0,
+      "replaceable": false
+    },
+    "sfx": [],
+    "voice": {
+      "at": 6.8,
+      "max": 8,
+      "duck_bgm_db": -10,
+      "extend_tail": false
+    }
+  },
+  "order_form": [
+    {
+      "key": "ship_to",
+      "max": 20,
+      "required": true
+    },
+    {
+      "key": "line1",
+      "max": 28,
+      "required": true
+    },
+    {
+      "key": "line2",
+      "max": 32,
+      "required": true
+    },
+    {
+      "key": "sign",
+      "max": 24,
+      "required": true
+    },
+    {
+      "key": "palette",
+      "options": [
+        "classic",
+        "frost"
+      ]
+    },
+    {
+      "key": "voice",
+      "type": "audio",
+      "max_sec": 8,
+      "required": false
+    }
+  ]
+}
