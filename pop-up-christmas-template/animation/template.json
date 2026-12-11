@@ -1,0 +1,124 @@
+{
+  "id": "pop-up-christmas",
+  "price_spark": null,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30
+  },
+  "video_layer": {
+    "segments": [
+      {
+        "file": "video/base.mp4",
+        "start": 0,
+        "dur": 15.066667
+      }
+    ],
+    "variants": [],
+    "safe_zones": [
+      {
+        "id": "opening",
+        "rect": [
+          45,
+          220,
+          630,
+          170
+        ]
+      },
+      {
+        "id": "note",
+        "rect": [
+          109,
+          140,
+          500,
+          193
+        ]
+      }
+    ]
+  },
+  "animation_layer": {
+    "font": "animation/fonts/patrickhand.ttf",
+    "palettes": {
+      "classic": {
+        "ink": "#654127"
+      }
+    },
+    "elements": [
+      {
+        "component": "greeting",
+        "appear": 5.35,
+        "fade_in": 0.55,
+        "width": 470,
+        "lines": [
+          {
+            "key": "line1",
+            "center": [
+              360,
+              192
+            ],
+            "size": 37
+          },
+          {
+            "key": "line2",
+            "center": [
+              360,
+              239
+            ],
+            "size": 34
+          },
+          {
+            "key": "sign",
+            "center": [
+              360,
+              292
+            ],
+            "size": 30
+          }
+        ]
+      }
+    ],
+    "opening_title": {
+      "file": "animation/opening-title.png",
+      "text": "Merry Christmas",
+      "fade_out_at": 0.73,
+      "fade_out_duration": 0.38
+    }
+  },
+  "audio_layer": {
+    "bgm": {
+      "default": "audio/background.m4a",
+      "in_at": 0,
+      "replaceable": false
+    },
+    "sfx": [],
+    "voice": {
+      "at": 7.0,
+      "max": 8,
+      "duck_bgm_db": -10,
+      "extend_tail": false
+    }
+  },
+  "order_form": [
+    {
+      "key": "line1",
+      "max": 34,
+      "required": true
+    },
+    {
+      "key": "line2",
+      "max": 36,
+      "required": true
+    },
+    {
+      "key": "sign",
+      "max": 24,
+      "required": true
+    },
+    {
+      "key": "voice",
+      "type": "audio",
+      "max_sec": 8,
+      "required": false
+    }
+  ]
+}
