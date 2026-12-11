@@ -1,0 +1,173 @@
+{
+  "id": "cat-gift",
+  "price_spark": null,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30
+  },
+  "video_layer": {
+    "segments": [
+      {
+        "file": "video/base.mp4",
+        "start": 0,
+        "dur": 13
+      }
+    ],
+    "variants": [],
+    "safe_zones": [
+      {
+        "id": "title",
+        "rect": [
+          95,
+          290,
+          530,
+          95
+        ]
+      },
+      {
+        "id": "photo",
+        "rect": [
+          120,
+          398,
+          481,
+          324
+        ]
+      },
+      {
+        "id": "note",
+        "rect": [
+          102,
+          743,
+          516,
+          216
+        ]
+      }
+    ]
+  },
+  "animation_layer": {
+    "font": "animation/fonts/patrickhand.ttf",
+    "palettes": {
+      "classic": {
+        "ink": "#78312c"
+      }
+    },
+    "elements": [
+      {
+        "component": "family-photo",
+        "field": "photo",
+        "rect": [
+          120,
+          398,
+          481,
+          324
+        ],
+        "appear": 11,
+        "fade_in": 0.35
+      },
+      {
+        "component": "greeting",
+        "appear": 11,
+        "fade_in": 0.35,
+        "width": 500,
+        "lines": [
+          {
+            "key": "ship_to",
+            "prefix": "To ",
+            "center": [
+              360,
+              770
+            ],
+            "size": 36
+          },
+          {
+            "key": "line1",
+            "center": [
+              360,
+              829
+            ],
+            "size": 29
+          },
+          {
+            "key": "line2",
+            "center": [
+              360,
+              869
+            ],
+            "size": 29
+          },
+          {
+            "key": "sign",
+            "center": [
+              360,
+              929
+            ],
+            "size": 31
+          }
+        ]
+      }
+    ],
+    "fixed_title": {
+      "text": "Merry Christmas",
+      "file": "animation/title.png"
+    },
+    "tracking": {
+      "center": [
+        360,
+        640
+      ],
+      "scale_start": 0.83,
+      "scale_at": 10,
+      "scale_per_second": 0.085,
+      "scale_max": 1
+    }
+  },
+  "audio_layer": {
+    "bgm": {
+      "default": "audio/background.m4a",
+      "in_at": 0,
+      "replaceable": false,
+      "contains_original_fall_sfx": true
+    },
+    "sfx": [],
+    "voice": {
+      "at": 6,
+      "max": 7,
+      "duck_bgm_db": -10,
+      "extend_tail": false
+    }
+  },
+  "order_form": [
+    {
+      "key": "photo",
+      "type": "image",
+      "required": true
+    },
+    {
+      "key": "ship_to",
+      "max": 20,
+      "required": true
+    },
+    {
+      "key": "line1",
+      "max": 28,
+      "required": true
+    },
+    {
+      "key": "line2",
+      "max": 32,
+      "required": true
+    },
+    {
+      "key": "sign",
+      "max": 24,
+      "required": true
+    },
+    {
+      "key": "voice",
+      "type": "audio",
+      "max_sec": 8,
+      "required": false
+    }
+  ]
+}
