@@ -1,0 +1,117 @@
+{
+  "id": "santa-gift",
+  "price_spark": null,
+  "canvas": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30
+  },
+  "video_layer": {
+    "segments": [
+      {
+        "file": "video/base.mp4",
+        "start": 0,
+        "dur": 15.066667
+      }
+    ],
+    "variants": [],
+    "safe_zones": [
+      {
+        "id": "lid",
+        "rect": [
+          72,
+          132,
+          534,
+          184
+        ]
+      }
+    ]
+  },
+  "animation_layer": {
+    "font": "animation/fonts/patrickhand.ttf",
+    "palettes": {
+      "classic": {
+        "ink": "#FFF0CE"
+      }
+    },
+    "elements": [
+      {
+        "component": "lid-greeting",
+        "appear": 11.65,
+        "fade_in": 0.55,
+        "width": 504,
+        "lines": [
+          {
+            "text": "Merry Christmas!",
+            "center": [
+              339,
+              166
+            ],
+            "size": 46
+          },
+          {
+            "key": "line1",
+            "center": [
+              339,
+              224
+            ],
+            "size": 28
+          },
+          {
+            "key": "line2",
+            "center": [
+              339,
+              259
+            ],
+            "size": 28
+          },
+          {
+            "key": "sign",
+            "center": [
+              339,
+              298
+            ],
+            "size": 25
+          }
+        ]
+      }
+    ]
+  },
+  "audio_layer": {
+    "bgm": {
+      "default": "audio/background.m4a",
+      "in_at": 0,
+      "replaceable": false
+    },
+    "sfx": [],
+    "voice": {
+      "at": 7.0,
+      "max": 8,
+      "duck_bgm_db": -10,
+      "extend_tail": false
+    }
+  },
+  "order_form": [
+    {
+      "key": "line1",
+      "max": 34,
+      "required": true
+    },
+    {
+      "key": "line2",
+      "max": 36,
+      "required": true
+    },
+    {
+      "key": "sign",
+      "max": 24,
+      "required": true
+    },
+    {
+      "key": "voice",
+      "type": "audio",
+      "max_sec": 8,
+      "required": false
+    }
+  ]
+}
